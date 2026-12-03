@@ -194,7 +194,7 @@ To request access to or deletion of data on the Lvl Gate RPG server (username, U
 
 1. **正版帳號 Genuine account**：必須持有已購買 Minecraft: Java Edition 的微軟帳號，不支援離線帳號。You must own Minecraft: Java Edition on your Microsoft account; offline accounts are not supported.
 2. **禁止修改與作弊 No tampering or cheating**：禁止修改、反編譯或重新包裝啟動器，禁止使用作弊客戶端、外掛或未經允許的模組，違反者可能被停權。Do not modify, decompile or repackage the launcher, or use cheat clients, hacks or unapproved mods. Violations may result in a ban.
-3. **伺服器規則 Server rules**：遊戲內行為規範另見社群公告，規則可能隨時更新。In-game rules are published in our community announcements and may be updated at any time.
+3. **伺服器規則 Server rules**：遊戲內行為規範另見 [Discord 社群](https://discord.gg/bCQ2m9tndP) 公告，規則可能隨時更新。In-game rules are published in our [Discord community](https://discord.gg/bCQ2m9tndP) announcements and may be updated at any time.
 4. **Minecraft EULA 與使用指南**：必須同時遵守 [Minecraft EULA](https://www.minecraft.net/eula) 與 [Minecraft 使用指南 Usage Guidelines](https://aka.ms/mcusageguidelines)。You must also follow the Minecraft EULA and Usage Guidelines.
 5. **免責 Disclaimer**：啟動器以「現況」提供。Lvl Gate RPG 是玩家社群經營的伺服器，與 Mojang、Microsoft 無關。The launcher is provided "as is". Lvl Gate RPG is a community-run server and is not affiliated with Mojang or Microsoft.
 
@@ -202,7 +202,10 @@ To request access to or deletion of data on the Lvl Gate RPG server (username, U
 
 ## 聯絡 Contact
 
-問題、建議或資料刪除請求 Questions, feedback or data deletion requests：jera00500@gmail.com
+問題、建議或資料刪除請求 Questions, feedback or data deletion requests：
+
+- Discord：https://discord.gg/bCQ2m9tndP
+- Email：jera00500@gmail.com
 
 ## 倉庫內容 Repository contents
 
