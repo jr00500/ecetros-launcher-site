@@ -123,3 +123,23 @@ footer.site .disclaimer { margin-top: 12px; font-size: .8rem; letter-spacing: .0
   .card { padding: 14px 16px; }
   th { white-space: normal; }
 }
+
+.cta { margin-top: 22px; }
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: var(--radius);
+  background: #5865f2;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.btn:hover { background: #4752c4; color: #fff; }
+
+header.site nav a.nav-discord {
+  color: #fff;
+  background: #5865f2;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+header.site nav a.nav-discord:hover { background: #4752c4; color: #fff; }

@@ -1,5 +1,8 @@
 # Ecetros Launcher
 
+### 💬 [加入 Discord 社群 Join our Discord → discord.gg/bCQ2m9tndP](https://discord.gg/bCQ2m9tndP)
+### 🌐 [官方網站 Website → jr00500.github.io/ecetros-launcher-site](https://jr00500.github.io/ecetros-launcher-site/)
+
 **Ecetros Launcher** 是 Minecraft Java 版 RPG 伺服器 **Lvl Gate RPG** 的官方 Windows 啟動器。
 
 **Ecetros Launcher** is the official Windows launcher for **Lvl Gate RPG**, a Minecraft: Java Edition RPG server.
@@ -10,8 +13,6 @@
 >
 > **Development status: in development, not yet released.**
 > Ecetros Launcher is under active development and is not yet available for download. This page describes what the launcher does, how it handles player accounts, its privacy policy and terms of service, for the Microsoft Azure app registration and Minecraft AppID review. The launcher will be released only after the review is approved.
-
-🌐 網站 Website：https://jr00500.github.io/ecetros-launcher-site/
 
 ## 目錄 Contents
 
