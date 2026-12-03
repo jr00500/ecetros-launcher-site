@@ -6,6 +6,13 @@ Official website for **Ecetros Launcher**, the Windows launcher for the **Lvl Ga
 
 🌐 https://jr00500.github.io/ecetros-launcher-site/
 
+> [!NOTE]
+> **開發狀態：開發中（尚未公開發佈）**
+> Ecetros Launcher 目前仍在開發中，尚未提供下載。這個網站用來說明啟動器的用途、帳號處理方式與隱私權政策，供 Microsoft Azure 應用程式註冊與 Minecraft AppID 審核參考。
+>
+> **Development status: in development, not yet released.**
+> Ecetros Launcher is under active development and is not yet available for download. This site describes what the launcher does, how it handles player accounts, and its privacy policy, for the Microsoft Azure app registration and Minecraft AppID review. The launcher will be distributed only after the review is approved.
+
 ## 頁面 Pages
 
 | 頁面 | 網址 |
