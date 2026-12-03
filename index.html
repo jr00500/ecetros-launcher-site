@@ -74,6 +74,48 @@
     </div>
   </div>
 
+  <h2 id="sign-in">登入流程<span class="en">How sign-in works</span></h2>
+  <div class="card">
+    <p>啟動器使用 Microsoft 官方的 <strong>OAuth 2.0 裝置碼流程</strong>（device code flow），只申請兩個權限：</p>
+    <table>
+      <tr><th><code>XboxLive.signin</code></th><td>用你的微軟帳號登入 Xbox Live，取得 Minecraft 遊戲身分<br><span class="updated">Sign in to Xbox Live to obtain your Minecraft identity</span></td></tr>
+      <tr><th><code>offline_access</code></th><td>取得 refresh token，讓你不必每次開啟啟動器都重新登入<br><span class="updated">Get a refresh token so you don't have to sign in every time</span></td></tr>
+    </table>
+    <ol class="steps">
+      <li>啟動器顯示一組代碼，你在<strong>微軟官方網頁</strong>輸入代碼並登入。</li>
+      <li>用 Microsoft token 換取 Xbox Live token，再換取 XSTS token。</li>
+      <li>用 XSTS token 向 Minecraft 服務取得 Minecraft token。</li>
+      <li>查詢你的 Minecraft 個人資料，確認帳號擁有 Java 版，並取得玩家名稱與 UUID。</li>
+      <li>之後用 refresh token 自動續期。所有 token 都只存在你電腦的 Windows 憑證管理員。</li>
+    </ol>
+    <p>進入伺服器時，遊戲用 Mojang 標準的 <code>join</code> / <code>hasJoined</code> 流程驗證身分：你的遊戲向 Mojang 宣告加入，我們的伺服器再向 Mojang 確認。整個過程中，<strong>我們的伺服器不會收到你的任何 token</strong>。</p>
+    <div class="en-block">
+      The launcher uses Microsoft's official <strong>OAuth 2.0 device code flow</strong> and requests only
+      <code>XboxLive.signin</code> and <code>offline_access</code>. You enter a code and sign in on Microsoft's own web page.
+      The launcher then exchanges the Microsoft token for Xbox Live and XSTS tokens, obtains a Minecraft token,
+      and checks your Minecraft profile to confirm you own Java Edition. Tokens are refreshed automatically and
+      stored only in Windows Credential Manager. When you join the server, identity is verified with Mojang's
+      standard <code>join</code> / <code>hasJoined</code> session flow, so <strong>our server never receives any of your tokens</strong>.
+    </div>
+  </div>
+
+  <h2>遊戲檔案與更新<span class="en">Game files &amp; updates</span></h2>
+  <div class="card">
+    <ul>
+      <li>原版遊戲、函式庫、素材與 <strong>Java 執行環境</strong>都從 Mojang 官方下載，你不需要自己安裝 Java。</li>
+      <li>遊戲裝在啟動器自己的資料夾（<code>%APPDATA%\Ecetros Launcher</code>），<strong>不會動到你原本的 <code>.minecraft</code></strong>。</li>
+      <li>伺服器需要的檔案列在一份<strong>經數位簽章的清單</strong>中，每個檔案都用 SHA-256 驗證，簽章或雜湊不符就不會啟動。</li>
+      <li>每次開啟只下載有變動的檔案；你的存檔、截圖、光影包與遊戲設定不會被刪除。</li>
+    </ul>
+    <div class="en-block">
+      Vanilla game files, libraries, assets and the <strong>Java runtime</strong> are all downloaded from Mojang's
+      official servers, so you don't need to install Java yourself. The game is installed in the launcher's own
+      folder and <strong>never touches your existing <code>.minecraft</code></strong>. Server files are listed in a
+      <strong>digitally signed manifest</strong> and every file is checked with SHA-256; the game will not start if
+      a signature or hash does not match. Your saves, screenshots, shader packs and settings are never deleted.
+    </div>
+  </div>
+
   <h2>系統需求<span class="en">System requirements</span></h2>
   <div class="card">
     <table>
@@ -88,6 +130,35 @@
     <p><span class="badge">即將推出 Coming soon</span></p>
     <p>啟動器目前仍在開發中，正式發佈後會在這裡提供下載。</p>
     <p class="updated">The launcher is still in development. The download will be available here once it is released.</p>
+  </div>
+
+  <h2 id="faq">常見問題<span class="en">FAQ</span></h2>
+  <div class="card faq">
+    <details>
+      <summary>為什麼不支援離線帳號？<span class="en">Why are offline accounts not supported?</span></summary>
+      <p>Lvl Gate RPG 只開放擁有正版 Minecraft Java 版的玩家，這也是 Minecraft EULA 的要求。正版驗證能確保每個角色都屬於真正的帳號擁有者，避免冒用。</p>
+      <p class="updated">Lvl Gate RPG is only for players who own Minecraft: Java Edition, as the Minecraft EULA requires. Genuine-account verification makes sure every character belongs to its real owner.</p>
+    </details>
+    <details>
+      <summary>啟動器會知道我的微軟密碼嗎？<span class="en">Does the launcher see my password?</span></summary>
+      <p>不會。你是在微軟官方網頁輸入密碼，啟動器只會收到微軟發給它的 token。</p>
+      <p class="updated">No. You type your password on Microsoft's own page; the launcher only receives the tokens Microsoft issues.</p>
+    </details>
+    <details>
+      <summary>如何登出或換帳號？<span class="en">How do I sign out or switch accounts?</span></summary>
+      <p>在啟動器裡按「登出」，存在 Windows 憑證管理員的 token 就會被清除，之後可以用另一個帳號登入。你也可以到 Microsoft 帳戶的「隱私權 → 應用程式和服務」撤銷 Ecetros Launcher 的存取權。</p>
+      <p class="updated">Click "Sign out" in the launcher to clear the tokens from Windows Credential Manager. You can also revoke Ecetros Launcher's access from your Microsoft account's apps and services page.</p>
+    </details>
+    <details>
+      <summary>如何完全移除啟動器？<span class="en">How do I remove the launcher completely?</span></summary>
+      <p>先在啟動器裡登出，再從 Windows「設定 → 應用程式」解除安裝。如果也要刪除遊戲檔案，可以手動刪除 <code>%APPDATA%\Ecetros Launcher</code> 資料夾。</p>
+      <p class="updated">Sign out in the launcher, uninstall it from Windows Settings → Apps, and delete the <code>%APPDATA%\Ecetros Launcher</code> folder if you also want to remove the game files.</p>
+    </details>
+    <details>
+      <summary>可以自己加模組或光影嗎？<span class="en">Can I add my own mods or shaders?</span></summary>
+      <p>模組由伺服器統一管理，不能自行加入。光影包可以自己放進 <code>shaderpacks</code> 資料夾使用。</p>
+      <p class="updated">Mods are managed by the server and cannot be added. You can put your own shader packs in the <code>shaderpacks</code> folder.</p>
+    </details>
   </div>
 
   <h2>聯絡我們<span class="en">Contact</span></h2>

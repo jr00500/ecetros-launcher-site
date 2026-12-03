@@ -59,13 +59,16 @@
   <h2>3. 保存在你電腦上的資料<span class="en">Data stored on your computer</span></h2>
   <div class="card">
     <ul>
-      <li>登入 token 保存在 <strong>Windows 憑證管理員</strong>（Windows Credential Manager）。</li>
-      <li>啟動器設定、遊戲檔案與下載快取保存在你電腦的使用者資料夾。</li>
-      <li>你可以在啟動器中登出，或解除安裝啟動器，來移除這些資料。</li>
+      <li>登入 token 只保存在 <strong>Windows 憑證管理員</strong>（Windows Credential Manager），不會寫成一般檔案。</li>
+      <li>啟動器設定、遊戲檔案、Java 執行環境與下載快取保存在 <code>%APPDATA%\Ecetros Launcher</code>。</li>
+      <li>啟動器用一個本機 SQLite 資料庫記錄設定與檔案更新狀態，<strong>裡面不存放任何 token</strong>。</li>
+      <li>在啟動器中登出，會清除憑證管理員裡的 token。解除安裝後，你可以手動刪除上述資料夾，移除其餘資料。</li>
     </ul>
     <div class="en-block">
-      Sign-in tokens are kept in Windows Credential Manager. Settings, game files and download cache
-      are kept in your user profile folder. Signing out or uninstalling the launcher removes them.
+      Sign-in tokens are kept only in Windows Credential Manager, never in plain files. Settings, game files,
+      the Java runtime and download cache are kept in <code>%APPDATA%\Ecetros Launcher</code>. A local SQLite
+      database stores settings and update state and <strong>contains no tokens</strong>. Signing out clears the
+      tokens from Credential Manager; after uninstalling, you can delete the folder above to remove the rest.
     </div>
   </div>
 

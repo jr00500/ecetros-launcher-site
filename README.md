@@ -34,6 +34,7 @@ Official website for **Ecetros Launcher**, the Windows launcher for the **Lvl Ga
 index.html     首頁
 privacy.html   隱私權聲明（中英對照）
 terms.html     服務條款（中英對照）
+404.html       找不到頁面
 style.css      樣式
 ```
 
